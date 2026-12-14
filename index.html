@@ -74,6 +74,9 @@ header.solid{background:rgba(28,43,33,.92)}
 .logo{font-family:'EB Garamond',serif;font-size:1.5rem;color:var(--bone);text-decoration:none;letter-spacing:.1em;line-height:1;display:flex;align-items:baseline;gap:.45rem}
 .logo img{height:46px;width:auto;align-self:center;margin-right:.15rem}
 @media (max-width:560px){.logo img{height:38px}}
+/* the logo already says Bed and Breakfast, and the menu needs the room */
+@media (min-width:821px){.logo small{display:none}}
+@media (min-width:821px) and (max-width:1000px){.logo img{height:36px}}
 .logo small{font-family:'Karla',sans-serif;font-size:.72rem;letter-spacing:.2em;color:var(--amber-bright);text-transform:uppercase}
 nav.links{display:flex;align-items:center;gap:26px}
 nav.links a{color:rgba(251,250,245,.85);text-decoration:none;font-size:.92rem;font-weight:500;transition:color .25s}
