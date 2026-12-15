@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/:path*", "has": [{ "type": "host", "value": "languor-bb-demo.vercel.app" }], "destination": "https://languorbnb.co.nz/:path*", "permanent": true }
+  ]
+}
